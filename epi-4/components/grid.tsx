@@ -7,29 +7,40 @@ export const Grid = () => {
     return (
     <div className = "max-w-7xl py-20 mx-auto border-x border-neutral-200 bg-gray-100 min-h-screen ">
         
-        <div className='grid grid-cols-2 divide-x divide-neutral-100'>
+        <div className='grid grid-cols-2 divide-x divide-neutral-200'>
                 <Card>
                     <CardHeader>
                     <CardTittle> LLM Models </CardTittle>
                     </CardHeader>
                     <CardCotent> Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi harum quam voluptatum tempore repellendus laudant!</CardCotent>  
-                    <CardSkeleton className='bg-blue-500'>
+                    <CardSkeleton className='bg-blue-200 rounded-2xl'>
                     </CardSkeleton>
                 </Card>
 
 
                 <Card>
                     <CardHeader>
-                    <CardTittle> LLM Models </CardTittle>
+                    <CardTittle> Gateway Models </CardTittle>
                     </CardHeader>
                     <CardCotent> Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi harum quamlendus laudantium cupiditate laborum </CardCotent>  
-                    <CardSkeleton className='bg-green-500'>
+                    <CardSkeleton className='bg-green-200 rounded-2xl'>
                     </CardSkeleton>
                 </Card>
 
+                  
 
               
         </div>
+        <Card className='grid-cols-1'>
+                    <CardHeader>
+                    <CardTittle> Function Models </CardTittle>
+                    </CardHeader>
+                    <CardCotent> Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi harum quamlendus laudantium cupiditate laborum </CardCotent>  
+                    <CardSkeleton className='bg-orange-200 rounded-2xl'>
+                    </CardSkeleton>
+                </Card>
+
+        
     </div>
   )
 }   
